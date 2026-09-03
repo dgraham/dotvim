@@ -4,7 +4,7 @@ let &packpath=&runtimepath
 source ~/.vim/vimrc
 ]])
 
-vim.lsp.enable('ts_ls')
+vim.lsp.enable('tsc')
 vim.lsp.enable('gopls')
 vim.lsp.enable('oxfmt')
 vim.lsp.enable('oxlint')
